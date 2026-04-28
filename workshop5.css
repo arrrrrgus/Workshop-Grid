@@ -1,0 +1,52 @@
+body {
+  /* padding: 0px; */
+  margin: 0px;
+}
+
+.magazine {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 140px);
+  gap: 12px;
+}
+
+.article {
+  border: 1px solid black;
+  border-radius: 8px;
+  background-color: rgb(242, 249, 255);
+  padding: 10px;
+  display: flex;
+  align-items: start;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.article.article--featured {
+  /* display: flex;
+  align-items: start;
+  flex-direction: column;
+  justify-content: flex-end; */
+  background: linear-gradient(135deg, #002258, #3768d1);
+  grid-area: 1/1/3/3;
+}
+
+.article--featured > p {
+  font-size: 11px;
+  color: #6ca9ff;
+}
+
+.article--featured > h2 {
+  color: white;
+  margin: 0;
+  font-size: 20px;
+}
+
+p {
+  font-size: 11px;
+  color: #93c5fd;
+}
+
+h3 {
+  font-size: 13px;
+  color: #485b7f;
+}

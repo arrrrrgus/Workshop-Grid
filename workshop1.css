@@ -1,0 +1,36 @@
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 10px;
+  margin: 10px;
+  gap: 20px 10px;
+}
+
+.photo {
+  border: 1px white;
+  padding: 30px;
+  gap: 15px 8px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.photo--1 {
+  background-color: red;
+}
+.photo--2 {
+  background-color: rgb(255, 240, 103);
+}
+.photo--3 {
+  background-color: rgb(47, 255, 0);
+}
+.photo--4 {
+  background-color: rgb(58, 13, 255);
+}
+.photo--5 {
+  background-color: rgb(255, 0, 132);
+}
+.photo--6 {
+  background-color: rgb(235, 145, 255);
+}
